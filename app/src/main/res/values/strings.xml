@@ -1,9 +1,9 @@
 <resources>
-    <string name="app_name">Chaitanya Store</string>
+    <string name="app_name">Kokanvedh</string>
     <string name="tagline">Every price, in one second.</string>
 
     <!-- Product list -->
-    <string name="logo_content_description">Chaitanya Store logo</string>
+    <string name="logo_content_description">Kokanvedh logo</string>
     <string name="items_in_price_list">%1$d items in price list</string>
     <string name="one_item_in_price_list">1 item in price list</string>
     <string name="price_list_empty">Price list is empty</string>

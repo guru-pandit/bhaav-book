@@ -265,7 +265,7 @@ fun SettingsScreen(
     }
 }
 
-private const val EXPORT_FILE_NAME_SETTINGS = "chaitanya_store_prices.csv"
+private const val EXPORT_FILE_NAME_SETTINGS = "kokanvedh_prices.csv"
 
 private val PRICE_SIZE_OPTIONS = listOf(
     PriceFontSize.NORMAL to R.string.settings_price_size_normal,

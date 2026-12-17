@@ -41,7 +41,7 @@ class CsvExporter @Inject constructor(
         )
 
         private const val SHARE_DIR = "shared"
-        private const val SHARE_FILE_NAME = "chaitanya_stores_prices.csv"
+        private const val SHARE_FILE_NAME = "kokanvedh_prices.csv"
     }
 
     // -----------------------------------------------------------------------
@@ -107,7 +107,7 @@ class CsvExporter @Inject constructor(
         val sendIntent = Intent(Intent.ACTION_SEND).apply {
             type = "text/csv"
             putExtra(Intent.EXTRA_STREAM, contentUri)
-            putExtra(Intent.EXTRA_SUBJECT, "Chaitanya Store — price list")
+            putExtra(Intent.EXTRA_SUBJECT, "Kokanvedh — price list")
             putExtra(Intent.EXTRA_TEXT, "Price list for ${products.size} items.")
             clipData = ClipData.newUri(context.contentResolver, SHARE_FILE_NAME, contentUri)
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
